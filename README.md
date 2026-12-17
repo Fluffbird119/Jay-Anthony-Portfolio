@@ -1,4 +1,4 @@
-Link To The Website: https://fluffbird119.github.io/Jay-Anthony-Portfolio/
+Link To The Portfolio: https://fluffbird119.github.io/Jay-Anthony-Portfolio/
 
 This is the code side of my portfolio website.
 
